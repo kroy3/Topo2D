@@ -121,7 +121,7 @@ The tool will then open a matplotlib window displaying the 2D topology diagram.
 
 ## Contributing
 
-Contributions, suggestions, and feature requests are welcome! If you encounter any issues or have ideas for improvements, please open an issue or submit a pull request. [CONTRIBUTING.md](CONTRIBUTING.md) has the setup steps and some places to start.
+Contributions, suggestions, and feature requests are welcome! If you encounter any issues or have ideas for improvements, please open an issue or submit a pull request.
 
 ---
 
