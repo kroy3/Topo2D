@@ -3,11 +3,12 @@ from setuptools import setup, find_packages
 setup(
     name="topo2d",
     version="0.1.0",
-    author="Your Name",
-    author_email="youremail@example.com",
+    author="Kushal Raj Roy",
+    url="https://github.com/kroy3/Topo2D",
     description="A 2D topology drawing tool for proteins based on PDB files.",
     long_description="Topo2d parses PDB files (using HELIX and SHEET records) and draws a 2D topology diagram using matplotlib.",
-    packages=find_packages(),
+    packages=find_packages(include=["topo2d"]),
+    python_requires=">=3.9",
     install_requires=[
         "matplotlib",
     ],

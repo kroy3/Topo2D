@@ -27,15 +27,13 @@
 
 ### Prerequisites
 
-- **Python 3.6+**  
+- **Python 3.9+**  
 - **pip**
 
-### Install via PyPI
-
-If Topo2d is available on PyPI, you can install it using pip:
+### Install from GitHub
 
 ```bash
-pip install topo2d
+pip install git+https://github.com/kroy3/Topo2D.git
 ```
 
 ### Install from Source
@@ -43,8 +41,8 @@ pip install topo2d
 1. **Clone the Repository or Download the Source Code:**
 
    ```bash
-   git clone https://github.com/yourusername/topo2d.git
-   cd topo2d
+   git clone https://github.com/kroy3/Topo2D.git
+   cd Topo2D
    ```
 
 2. **Install in Editable Mode (Development Mode):**
@@ -123,7 +121,7 @@ The tool will then open a matplotlib window displaying the 2D topology diagram.
 
 ## Contributing
 
-Contributions, suggestions, and feature requests are welcome! If you encounter any issues or have ideas for improvements, please open an issue or submit a pull request on the [GitHub repository](https://github.com/yourusername/topo2d).
+Contributions, suggestions, and feature requests are welcome! If you encounter any issues or have ideas for improvements, please open an issue or submit a pull request. [CONTRIBUTING.md](CONTRIBUTING.md) has the setup steps and some places to start.
 
 ---
 
